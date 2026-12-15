@@ -40,7 +40,7 @@ Pistas de que tu teléfono es de 32 bits:
 - Tiene **2 GB de RAM o menos**.
 - Trae **Android 9 o anterior**, o es una edición **Android Go**.
 
-Ojo: lo que cuenta es el **Android que trae**, no solo el procesador. Hay teléfonos con procesador de 64 bits que vienen con Android de 32 bits para ahorrar memoria (como el Moto E6s). Si quieres saberlo con seguridad, una app como **CPU-Z** lo muestra en *Sistema → Arquitectura del kernel* (`armv7` o `armeabi-v7a` es 32 bits; `aarch64` o `arm64` es 64 bits).
+Ojo: lo que cuenta es el **Android que trae**, no solo el procesador. Hay teléfonos con procesador de 64 bits que vienen con Android de 32 bits para ahorrar memoria. Si quieres saberlo con seguridad, una app como **CPU-Z** lo muestra en *Sistema → Arquitectura del kernel* (`armv7` o `armeabi-v7a` es 32 bits; `aarch64` o `arm64` es 64 bits).
 
 ## Cómo instalarla
 
