@@ -87,6 +87,3 @@ Necesita un computador con procesador **Intel o AMD de 64 bits** y un Linux de l
 Sugerencias o problemas: **librelabsconsultas@proton.me**
 
 Hecho por **Libre Labs**.
-Sugerencias o problemas: **librelabsconsultas@proton.me**
-
-Hecho por **Libre Labs**.
