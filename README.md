@@ -12,6 +12,10 @@
   <a href="https://github.com/LibreLabsprojects/lucid-hub-releases/releases/latest"><b>⬇️ Descargar la última versión</b></a>
 </p>
 
+<p align="center">
+  <b>Español</b> · <a href="README.en.md">English</a>
+</p>
+
 ---
 
 Lucid Hub es un reproductor para la música y los videos que ya tienes en tu teléfono Android o en tu computador con Linux.
@@ -21,6 +25,10 @@ Lucid Hub es un reproductor para la música y los videos que ya tienes en tu tel
 **Música:** playlists, letras con karaoke y traducción, carátulas, ecualizador, temas (incluidos los retro con aspecto de MP3), copias de seguridad, **compartir música con teléfonos cercanos y sincronizar tus teléfonos, sin internet**.
 
 **En el computador (Linux, versión de prueba):** tu música con carpetas, videos con portadas grandes, copia en la nube y **compartir y sincronizar con tu teléfono** por tu Wi-Fi.
+
+**Entre tus aparatos:** con tu cuenta de Google (opcional), el video que dejas a medias en el teléfono sigue en el computador, y al revés.
+
+La app está en **español e inglés**.
 
 Este repositorio es solo para **descargar la app**. Cada versión está en [Releases](https://github.com/LibreLabsprojects/lucid-hub-releases/releases), con sus novedades.
 
@@ -49,7 +57,7 @@ Ojo: lo que cuenta es el **Android que trae**, no solo el procesador. Hay teléf
 3. Si Android lo pide, permite **instalar apps de esta fuente** (es una app que no viene de Play Store).
 4. Toca **Instalar**.
 
-**Para actualizar:** desde la versión 1.6.0, la app te avisa en Inicio cuando hay una versión nueva y la instala por ti (también en *Ajustes → Información → Buscar actualizaciones*). Si tienes una versión anterior, actualiza a mano una última vez: descarga la nueva (del mismo tipo: 32 bits si usabas esa) y ábrela. Se instala encima y conserva tus playlists, nombres, carátulas y ajustes.
+**Para actualizar:** desde la versión 1.6.0, la app te avisa en Inicio cuando hay una versión nueva y, si aceptas, la instala por ti (también en *Ajustes de la app → Buscar actualizaciones*). Si tienes una versión anterior, actualiza a mano una última vez: descarga la nueva (del mismo tipo: 32 bits si usabas esa) y ábrela. Se instala encima y conserva tus playlists, nombres, carátulas y ajustes.
 
 Necesita **Android 7.0 o más nuevo**.
 
@@ -60,7 +68,7 @@ Necesita **Android 7.0 o más nuevo**.
 3. Ábrelo con doble clic. No hace falta instalar nada más.
 4. La primera vez, la app pregunta si quieres agregarla a tus aplicaciones: así aparece en el menú y en *«Abrir con…»* para tus canciones y videos.
 
-Necesita un computador con procesador **Intel o AMD de 64 bits** y un Linux de los últimos años (**Ubuntu 22.04** o más nuevo, Linux Mint 21, Debian 12, Fedora, Arch…). Se actualiza sola: avisa cuando hay una versión nueva.
+Necesita un computador con procesador **Intel o AMD de 64 bits** y un Linux de los últimos años (**Ubuntu 22.04** o más nuevo, Linux Mint 21, Debian 12, Fedora, Arch…). Avisa cuando hay una versión nueva y, si aceptas, se actualiza sola.
 
 - **Si no abre con doble clic,** ábrela desde una terminal con `./LucidHub-*.AppImage --appimage-extract-and-run`.
 - **Si el teléfono no encuentra al computador** al compartir o sincronizar y tienes cortafuegos (por ejemplo `ufw`), abre los puertos de Lucid Hub para tu red local:
@@ -79,8 +87,8 @@ Necesita un computador con procesador **Intel o AMD de 64 bits** y un Linux de l
 - Al **compartir con un teléfono cercano**, las canciones y los videos van directo de un teléfono al otro, sin pasar por internet: si los dos están en el mismo Wi-Fi, por esa red (con una clave que solo conocen los dos); si no, por Bluetooth y Wi-Fi directo. Para buscar teléfonos, Android pide **"Dispositivos cercanos"** y **"Ubicación"**: la app no usa ni guarda tu ubicación, y solo los pide cuando entras a compartir.
 - Se conecta a internet para buscar carátulas, nombres, letras y fotos de artistas en bases de datos abiertas (MusicBrainz, Cover Art Archive, LRCLIB y Wikimedia) y, si lo activas, en iTunes. Solo envía el nombre de la canción o del artista.
 - Si buscas la portada de una serie o un anime, envía a TVmaze y AniList solo el nombre que escribes. Para traducir letras y subtítulos descarga paquetes de idioma una vez; la traducción se hace dentro del teléfono.
-- Una vez al día, la app pregunta aquí, en GitHub, si hay una versión nueva (se puede desactivar). Para instalar las actualizaciones, Android pide permitir que Lucid Hub **instale apps**, y siempre pregunta antes de instalar. En el computador, descarga la versión nueva junto a la actual y te pide reiniciar la app.
-- La cuenta de Google es **opcional**: solo sirve para guardar tus copias de seguridad en la nube, donde solo tú puedes verlas.
+- Cada 6 horas, como máximo, la app pregunta aquí, en GitHub, si hay una versión nueva (se puede desactivar). Para instalar las actualizaciones, Android pide permitir que Lucid Hub **instale apps**, y siempre pregunta antes de instalar. En el computador, descarga la versión nueva junto a la actual y te pide reiniciar la app.
+- La cuenta de Google es **opcional**: sirve para guardar en la nube tus copias de seguridad y el progreso de tus videos (el nombre, el tamaño y la duración del archivo, y hasta dónde lo viste; nunca el video). Solo tu cuenta puede leerlos desde la app. El progreso se guarda solo al iniciar sesión, no incluye los videos ocultos y se puede apagar en *Copia de seguridad*.
 
 ## Contacto
 
